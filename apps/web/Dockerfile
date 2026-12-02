@@ -1,4 +1,4 @@
-FROM node:22-alpine AS build
+FROM node:25-alpine AS build
 WORKDIR /app
 # Node prueba antes las direcciones IPv4: en redes con IPv6 lento o roto evita los EAI_AGAIN y ERR_SOCKET_TIMEOUT.
 ENV NODE_OPTIONS=--dns-result-order=ipv4first
